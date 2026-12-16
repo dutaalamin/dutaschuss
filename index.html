@@ -147,8 +147,8 @@
   <div class="stage">
     <div class="scene"><div class="calendar" id="cal"><img class="photo" src="assets/calendar.webp" alt="Linen advent calendar shaped like a house with 24 numbered pockets"><img class="bow" src="assets/decor/bow.webp" alt=""></div></div>
     <aside class="show" id="show" aria-live="polite" data-speed="-.08">
-      <div class="pic"><img id="showImg" src="assets/gifts/09.webp" alt=""></div>
-      <div><span class="day" id="showDay">day 9 · today</span><h3 id="showName">Pull a gift from a pocket</h3><p id="showNote">Tap any pocket. Something small is waiting inside each one.</p></div>
+      <div class="pic"><img id="showImg" src="assets/gifts/01.webp" alt=""></div>
+      <div><span class="day" id="showDay">day 1 · today</span><h3 id="showName">Pull a gift from a pocket</h3><p id="showNote">Tap any pocket. Something small is waiting inside each one.</p></div>
     </aside>
   </div>
 </section>
@@ -226,7 +226,13 @@
   const cal = document.getElementById("cal");
   const showImg = document.getElementById("showImg"), showDay = document.getElementById("showDay"),
         showName = document.getElementById("showName"), showNote = document.getElementById("showNote");
-  const TODAY = 9;
+  const getToday = () => Math.min(new Date().getDate(), gifts.length);
+  let TODAY = getToday(), selectedDay = null;
+  const showGift = day => {
+    const [name, note] = gifts[day - 1], n = String(day).padStart(2, "0");
+    showImg.src = `assets/gifts/${n}.webp`; showImg.alt = name;
+    showDay.textContent = `day ${day} · today`; showName.textContent = name; showNote.textContent = note;
+  };
   gifts.forEach(([name, note], i) => {
     const r = Math.floor(i / 4), c = i % 4, x = 70 + c * 162.3, y = 330 + r * 155.4, n = String(i + 1).padStart(2, "0");
     const b = document.createElement("button");
@@ -240,13 +246,26 @@
       const open = b.classList.toggle("open");
       b.classList.remove("today");
       b.setAttribute("aria-expanded", open);
-      if (!open) return;
+      if (!open) { selectedDay = null; return; }
+      selectedDay = i + 1;
       showImg.src = `assets/gifts/${n}.webp`; showImg.alt = name;
       showImg.classList.remove("enter"); void showImg.offsetWidth; showImg.classList.add("enter");
       showDay.textContent = `day ${i + 1}`; showName.textContent = name; showNote.textContent = note;
     };
     cal.append(b);
   });
+  showGift(TODAY);
+  const refreshToday = () => {
+    const next = getToday();
+    if (next !== TODAY) {
+      TODAY = next;
+      cal.querySelectorAll(".slot").forEach((slot, i) => slot.classList.toggle("today", i + 1 === TODAY && !slot.classList.contains("open")));
+      if (selectedDay === null) showGift(TODAY);
+    }
+    const now = new Date(), midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    setTimeout(refreshToday, midnight - now + 50);
+  };
+  { const now = new Date(), midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1); setTimeout(refreshToday, midnight - now + 50); }
 
   // split statements into their real rendered lines (measured), each line rises in turn; redone on resize
   const splitLines = p => {
