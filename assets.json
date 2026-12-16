@@ -1,0 +1,278 @@
+[
+  {
+    "file": "assets/calendar.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/calendar.webp",
+    "bytes": 322054,
+    "sha256": "080b459812db73759e526031c97eb8ef698b507d03976860347914eabbf41318"
+  },
+  {
+    "file": "assets/decor/bauble-cord.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/bauble-cord.webp",
+    "bytes": 726,
+    "sha256": "a9622e0c751240c6a22d426c167475b05280bdd2fb654055603f765aa6953324"
+  },
+  {
+    "file": "assets/decor/bauble.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/bauble.webp",
+    "bytes": 34634,
+    "sha256": "b7e02960ed559b9af111e5c0606d5eb4dbb42bdfdaac7b772334796c1713bc47"
+  },
+  {
+    "file": "assets/decor/bear-green-cord.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/bear-green-cord.webp",
+    "bytes": 742,
+    "sha256": "947efa27af6b2b721ceaa87f89dc36cd4d9cbf30aee9ad03ca4e90bad22b6fd4"
+  },
+  {
+    "file": "assets/decor/bear-green.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/bear-green.webp",
+    "bytes": 42426,
+    "sha256": "2f6e660f1a5b3f8e1510e39aa949cbcbde94e3d1461cf9ee1b5cb11f2973a8e2"
+  },
+  {
+    "file": "assets/decor/bear-white-cord.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/bear-white-cord.webp",
+    "bytes": 610,
+    "sha256": "53c678006847bf895f388cf4e468341defe6dd63677e95659aa834e8f318bb4d"
+  },
+  {
+    "file": "assets/decor/bear-white.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/bear-white.webp",
+    "bytes": 38136,
+    "sha256": "d9bd1f29ad4cffdcbaa3e8ed33e812e4b7f6cc2f4bd6778d1be409a9adba0e66"
+  },
+  {
+    "file": "assets/decor/bow.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/bow.webp",
+    "bytes": 8742,
+    "sha256": "92c6d711d87fb1f24fd1571a2a672636f704eb7f8e8cebc093a5cb0d08e2379c"
+  },
+  {
+    "file": "assets/decor/branch-a.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/branch-a.webp",
+    "bytes": 259408,
+    "sha256": "fa323e724b3e6bd40eeeb0a73dc134975535f2fd81c37e498fbefbea0183c284"
+  },
+  {
+    "file": "assets/decor/branch-b.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/branch-b.webp",
+    "bytes": 274624,
+    "sha256": "daaa35ca20cafdf4d6d80082aa6b3885e19a97cf50f872c3fb220e4beeacd8d2"
+  },
+  {
+    "file": "assets/decor/candle.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/candle.webp",
+    "bytes": 26858,
+    "sha256": "161628d6006619d9edf02c25f16405159acdbeb19237a8a2fdc77e8151046d65"
+  },
+  {
+    "file": "assets/decor/carousel-cord.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/carousel-cord.webp",
+    "bytes": 658,
+    "sha256": "265973624df0fcba00bd1909776458f78b0ae21dc6df098a24619af9cb82afa2"
+  },
+  {
+    "file": "assets/decor/carousel.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/carousel.webp",
+    "bytes": 46356,
+    "sha256": "702ebe813e73ec1eae32a36fc40668786925524509cfd28deefa23f000786e9a"
+  },
+  {
+    "file": "assets/decor/heart-gold-cord.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/heart-gold-cord.webp",
+    "bytes": 788,
+    "sha256": "5498419ccbe1d4093e045002b2563ade7801cd8a088a57e044945249193ea505"
+  },
+  {
+    "file": "assets/decor/heart-gold.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/heart-gold.webp",
+    "bytes": 41778,
+    "sha256": "788b1ddbdcb2d156689e2011aa0f4dccf95ab250249e0158755ba5e685758ad9"
+  },
+  {
+    "file": "assets/decor/star-cord.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/star-cord.webp",
+    "bytes": 712,
+    "sha256": "978de0a4d818a6bc954bd796729657828eb08547041284dc110e08adc8ba15cd"
+  },
+  {
+    "file": "assets/decor/star.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/decor/star.webp",
+    "bytes": 43638,
+    "sha256": "875c84e76febfe22a75903b489cb059476a2b744589f8d70f72a0d684be4b84d"
+  },
+  {
+    "file": "assets/gifts/01.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/01.webp",
+    "bytes": 11590,
+    "sha256": "4a5c1371031fe2307dd3f32974b6da5c684f43c4c9ddc83bee447bfcfb3141e4"
+  },
+  {
+    "file": "assets/gifts/02.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/02.webp",
+    "bytes": 22086,
+    "sha256": "a0c63f589ea78527703ff3cebf52c7f9c50c3b8ae4779d6c41a5de6dd61f7981"
+  },
+  {
+    "file": "assets/gifts/03.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/03.webp",
+    "bytes": 15738,
+    "sha256": "ef1da2dccdd69dfb0edc168ccb6cac722f82f265ea2d92f915f3c69abf6d4595"
+  },
+  {
+    "file": "assets/gifts/04.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/04.webp",
+    "bytes": 10152,
+    "sha256": "82f33ea50ea51bb5721e79d3ede8ea57683dcd934973df1eb3e1964925bc3096"
+  },
+  {
+    "file": "assets/gifts/05.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/05.webp",
+    "bytes": 19934,
+    "sha256": "6c8df4056cb13e89febc5d5bf297db798eee96d68570bc80b36e4be3c4833733"
+  },
+  {
+    "file": "assets/gifts/06.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/06.webp",
+    "bytes": 20046,
+    "sha256": "11f95e34fad17178e284258aefa7ba03818067408d3d400737debdb8e54448c5"
+  },
+  {
+    "file": "assets/gifts/07.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/07.webp",
+    "bytes": 17298,
+    "sha256": "bf8a68d072bf4419129e51c19410063c1117c7c9be49c76e27f60de45078b02a"
+  },
+  {
+    "file": "assets/gifts/08.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/08.webp",
+    "bytes": 23696,
+    "sha256": "a9fb52ecafd6811acd3e65046be01d2c9939619cbba1f8f1aab8f9d0774a74b5"
+  },
+  {
+    "file": "assets/gifts/09.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/09.webp",
+    "bytes": 25636,
+    "sha256": "ce4c1093c9bff3dacc2c2dd7af2ab74bc524c8fbb425dade5b3a16349201d729"
+  },
+  {
+    "file": "assets/gifts/10.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/10.webp",
+    "bytes": 19596,
+    "sha256": "edfc17234aa29a46489429e4ba6dd3edae05694682fae0545a208c6c366079d3"
+  },
+  {
+    "file": "assets/gifts/11.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/11.webp",
+    "bytes": 20990,
+    "sha256": "fb6e3f62b9a75926e452d1b7ddbebadc109e0dee3d209c6694d73fc896764ed7"
+  },
+  {
+    "file": "assets/gifts/12.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/12.webp",
+    "bytes": 22760,
+    "sha256": "f52df75d055eecc020bcf4af2c2f6033d86686f23889a356ed86e43b16d7a22d"
+  },
+  {
+    "file": "assets/gifts/13.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/13.webp",
+    "bytes": 12098,
+    "sha256": "00792c8663fef68a0b6b81e2b4afd8d9d65e2a4fe74d8ea5ebd10e3bc2fd563d"
+  },
+  {
+    "file": "assets/gifts/14.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/14.webp",
+    "bytes": 22008,
+    "sha256": "1707b2901a3520cadd5f45661731bb90b52682f524f9ef1d5e7d6a3cd06c8194"
+  },
+  {
+    "file": "assets/gifts/15.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/15.webp",
+    "bytes": 24762,
+    "sha256": "b809e64b16725db152c71281e4b6515c90600ea1600db828063bc34a30465e7e"
+  },
+  {
+    "file": "assets/gifts/16.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/16.webp",
+    "bytes": 27730,
+    "sha256": "523e2eba0111ec94836dd92c0cfa10da0ae742f102b54e29bf24bcb15538acce"
+  },
+  {
+    "file": "assets/gifts/17.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/17.webp",
+    "bytes": 18592,
+    "sha256": "43d6b5db2b0a2a84cd54cc18b6bd57a02e3a7a95e7f4f8b99771daf4529f5ad0"
+  },
+  {
+    "file": "assets/gifts/18.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/18.webp",
+    "bytes": 11184,
+    "sha256": "a905c33a5903045459b90783157af44e3717000e9833b4f5b4770e4b2a9530ed"
+  },
+  {
+    "file": "assets/gifts/19.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/19.webp",
+    "bytes": 24982,
+    "sha256": "06a4d32fef2398dc4efdf8c1be329f2cf33746c786d638d452e2fd0164bdf2a3"
+  },
+  {
+    "file": "assets/gifts/20.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/20.webp",
+    "bytes": 26508,
+    "sha256": "fd8a28813314c33d5e815b2ab9cac32e5dda6e6bad8d34ff9255a62e7ebbdbfc"
+  },
+  {
+    "file": "assets/gifts/21.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/21.webp",
+    "bytes": 24670,
+    "sha256": "945160ec2a0109cda9f19df59d7db1fc78d422d4cff2fb01b397e1fb6f747f02"
+  },
+  {
+    "file": "assets/gifts/22.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/22.webp",
+    "bytes": 22468,
+    "sha256": "9ea9c720c7ede770267164f09a7228a396cbb00a68b837dbfb5d56477bfe75e7"
+  },
+  {
+    "file": "assets/gifts/23.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/23.webp",
+    "bytes": 16828,
+    "sha256": "40f9b68865e521eecd8aba2792fcff0b9376d7e047f62930d4b37117a160d387"
+  },
+  {
+    "file": "assets/gifts/24.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/gifts/24.webp",
+    "bytes": 15542,
+    "sha256": "7821f473406fc2db6dc4737bceb0f6837018a3c68bc40dd6fbfe0c4228261b02"
+  },
+  {
+    "file": "assets/linen.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/linen.webp",
+    "bytes": 431326,
+    "sha256": "9d2f7f6f55bb9b7f72900161a87ea73628a66ab84e5c3e79f312dc4ab712ccb1"
+  },
+  {
+    "file": "assets/redfelt.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/redfelt.webp",
+    "bytes": 303102,
+    "sha256": "995d11ce528c9c8493795cd1999543556133ec44b63f611bc3ce4e1b5bac3e96"
+  },
+  {
+    "file": "assets/strip-wide.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/strip-wide.webp",
+    "bytes": 402668,
+    "sha256": "6f7d7a68900ded88cda78a5e90977f307788b602b86bb227d57ad9f2bd56788a"
+  },
+  {
+    "file": "assets/tex/knit-tile.jpg",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/tex/knit-tile.jpg",
+    "bytes": 55349,
+    "sha256": "bf334b7dca6b1a5e1960a9cfd8b8eb25306a5065b74e30835c075e9abfe4180d"
+  },
+  {
+    "file": "assets/title.webp",
+    "url": "https://media.prettysites.io/products/quiet-season/v1/assets/title.webp",
+    "bytes": 405308,
+    "sha256": "7197af6de287628f2966671c1c8b9d603178a4d4d977f3afbd46400f364c3757"
+  }
+]

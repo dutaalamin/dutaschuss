@@ -1,31 +1,315 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#e9e9e2"><meta name="description" content="SCHUSS alpine equipment, made for the whole mountain.">
-<title>SCHUSS — Alpine equipment, reimagined</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Quiet Season — Advent calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500&family=Pinyon+Script&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#e9e9e2;--ink:#171916;--muted:#74766f;--wine:#71394d;--line:rgba(23,25,22,.18);--ease:cubic-bezier(.2,.75,.25,1)}*{box-sizing:border-box}html{background:var(--paper);scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,Arial,sans-serif}button,a{font:inherit;color:inherit}button{cursor:pointer}a{text-decoration:none}.mono{font:10px 'DM Mono',monospace;letter-spacing:.06em;text-transform:uppercase}.top{height:78px;padding:0 4.2vw;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;position:relative;z-index:5}.wordmark{font:600 21px Georgia,serif;letter-spacing:-.08em}.tabs{display:flex;gap:2px;padding:4px;background:#deded6;border-radius:999px}.tabs button{border:0;background:transparent;padding:10px 20px;border-radius:99px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.tabs button.active{background:#1a1b19;color:white}.bag{justify-self:end;border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 18px;font-size:11px}.bag b{background:var(--wine);color:white;border-radius:50%;padding:3px 6px;margin-left:8px}.hero{height:calc(100svh - 78px);min-height:610px;max-height:940px;position:relative;padding:18px 3.2vw 26px;overflow:hidden}.hero-media{position:absolute;inset:18px 3.2vw 26px;overflow:hidden;border-radius:3px;background:#c7d2d5}.hero-media img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 48%;filter:saturate(.8);animation:arrive 1.1s var(--ease) both}.hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,27,39,.25),transparent 48%,rgba(10,24,31,.1)),linear-gradient(0deg,rgba(6,20,30,.34),transparent 35%)}@keyframes arrive{from{transform:scale(1.04);opacity:.6}to{transform:scale(1);opacity:1}}.hero-title{position:absolute;z-index:2;left:8.5%;top:15%;color:#fff;max-width:600px}.eyebrow{font-size:10px;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(58px,9vw,136px);font-weight:500;line-height:.82;letter-spacing:-.095em;margin:25px 0 18px}.hero-title p{font-size:13px;max-width:260px;line-height:1.55}.hero-foot{position:absolute;z-index:2;left:8.5%;bottom:8%;color:white;display:flex;align-items:end;gap:24px}.hero-foot strong{font-size:11px;font-weight:600}.hero-foot span{font-size:10px;opacity:.8}.product-panel{position:absolute;z-index:3;right:6.5%;top:50%;transform:translateY(-50%);width:300px;padding:18px;background:rgba(240,240,234,.92);backdrop-filter:blur(14px);box-shadow:0 16px 60px #12202a1a;transition:transform .35s var(--ease),opacity .3s}.panel-image{height:220px;background:#e3e3dc;overflow:hidden;position:relative}.panel-image img{width:100%;height:100%;object-fit:cover;object-position:16% center;mix-blend-mode:multiply;filter:grayscale(.8) contrast(1.05)}.panel-top{display:flex;justify-content:space-between;align-items:start;margin-top:16px}.panel-top h2{font:400 25px Georgia,serif;letter-spacing:-.04em;margin:0}.price{font:16px Georgia,serif}.panel-desc{font-size:11px;line-height:1.6;color:#656760;margin:12px 0 16px}.specs{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid var(--line);padding-top:13px;margin-bottom:17px}.specs span{font-size:9px;color:var(--muted)}.specs b{display:block;color:var(--ink);font-size:10px;margin-top:5px;font-weight:600}.add{width:100%;border:0;border-radius:2px;background:var(--wine);color:white;padding:14px;font-size:10px;letter-spacing:.11em;text-transform:uppercase;transition:background .2s}.add:hover{background:#4b2836}.hotspot{position:absolute;z-index:4;width:28px;height:28px;border:1px solid #fff;border-radius:50%;background:#ffffff55;backdrop-filter:blur(5px);display:grid;place-items:center;color:white}.hotspot:after{content:"";width:5px;height:5px;border-radius:50%;background:#fff}.hotspot:hover{transform:scale(1.18)}.hs-one{left:48%;top:43%}.hs-two{left:55%;top:52%}.hs-three{left:39%;top:66%}.slide-count{position:absolute;right:7%;bottom:7%;z-index:3;color:#fff;display:flex;gap:10px;align-items:center}.slide-count b{font-size:12px;font-weight:500}.slide-count span{width:54px;height:1px;background:#ffffff88}.ticker{overflow:hidden;padding:21px 0;border-bottom:1px solid var(--line);white-space:nowrap}.ticker div{width:max-content;animation:marquee 26s linear infinite;font:12px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}.ticker i{font-style:normal;padding:0 32px;color:var(--wine)}@keyframes marquee{to{transform:translateX(-50%)}}.section-head{display:flex;justify-content:space-between;align-items:end;padding:70px 5vw 24px}.section-head h2{font:400 clamp(38px,5.5vw,76px) Georgia,serif;letter-spacing:-.07em;margin:0}.section-head p{font-size:11px;color:var(--muted);max-width:220px;line-height:1.6}.catalog{padding:0 5vw 90px}.filters{display:flex;gap:8px;padding:20px 0;border-top:1px solid var(--line)}.filters button{border:1px solid var(--line);border-radius:99px;padding:9px 15px;background:transparent;font-size:10px}.filters button.active{background:var(--ink);color:white}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.item{border:0;background:#dfdfd8;text-align:left;padding:0;position:relative;overflow:hidden;transition:transform .3s var(--ease)}.item:hover{transform:translateY(-5px)}.item-visual{height:clamp(180px,24vw,330px);display:grid;place-items:center;overflow:hidden;background:#e2e2dc}.item-visual img{width:100%;height:100%;object-fit:cover;filter:grayscale(.55);mix-blend-mode:multiply;transition:transform .6s var(--ease)}.item:hover .item-visual img{transform:scale(1.05)}.item:nth-child(2n) .item-visual img{object-position:70% center}.item-info{padding:14px;display:flex;justify-content:space-between;gap:8px}.item-info strong{font:400 18px Georgia,serif}.item-info span{font:12px Georgia,serif}.item-info small{display:block;font:9px 'DM Mono',monospace;color:var(--muted);margin-top:5px;text-transform:uppercase}.item-tag{position:absolute;top:12px;left:12px;background:#f2f2ed;padding:6px 8px;font-size:8px;letter-spacing:.08em;text-transform:uppercase}.story{min-height:440px;background:#1e2d33;color:#f3f2eb;padding:76px 7vw;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw}.story img{width:100%;height:310px;object-fit:cover;filter:saturate(.7)}.story h2{font:400 clamp(40px,6vw,82px) Georgia,serif;line-height:.95;letter-spacing:-.07em;margin:20px 0}.story p{font-size:12px;line-height:1.7;color:#c3c8c6;max-width:360px}.story a{display:inline-block;margin-top:16px;border-bottom:1px solid #ffffff80;padding-bottom:7px;font-size:10px;text-transform:uppercase;letter-spacing:.12em}.footer{display:flex;justify-content:space-between;padding:28px 5vw;font-size:9px;color:var(--muted)}.toast{position:fixed;z-index:10;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#1b1d1b;color:#fff;padding:12px 18px;font-size:11px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:760px){.top{height:66px;padding:0 18px;grid-template-columns:1fr auto}.tabs{position:absolute;top:72px;left:50%;transform:translateX(-50%);z-index:4}.tabs button{padding:9px 14px;font-size:9px}.hero{height:calc(100svh - 66px);min-height:680px;padding:12px}.hero-media{inset:12px;border-radius:2px}.hero-title{left:7%;top:23%}.hero h1{font-size:clamp(60px,17vw,100px)}.hero-title p{font-size:11px}.product-panel{top:auto;bottom:26px;right:22px;transform:none;width:min(260px,65vw);padding:12px}.panel-image{height:112px}.panel-top h2{font-size:20px}.panel-desc{font-size:9px;margin:8px 0}.specs{padding-top:8px;margin-bottom:10px}.specs span{font-size:8px}.specs b{font-size:9px}.add{padding:11px;font-size:9px}.hero-foot{left:7%;bottom:6%}.hs-one{left:40%;top:44%}.hs-two{left:55%;top:51%}.hs-three{left:35%;top:66%}.section-head{padding:50px 20px 18px;display:block}.section-head h2{font-size:48px}.section-head p{margin:12px 0 0}.catalog{padding:0 16px 55px}.filters{overflow:auto}.filters button{white-space:nowrap}.grid{grid-template-columns:repeat(2,1fr);gap:8px}.item-visual{height:45vw;max-height:260px}.item-info{padding:10px}.item-info strong{font-size:15px}.story{padding:48px 22px;grid-template-columns:1fr;gap:24px}.story img{height:220px}.story h2{font-size:54px}.footer{padding:20px;gap:20px}.slide-count{right:7%;bottom:44%}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
-</style></head>
+  :root {
+    --wall: #a90a1d;
+    --red: #c4122f;
+    --ink: #2a1d14;
+    --script: "Pinyon Script", cursive;
+    --cond: "Barlow Condensed", sans-serif;
+    --spring: cubic-bezier(.28, 1.55, .5, 1);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { overflow-x: clip; }
+  body { font: 400 14px/1.5 Barlow, sans-serif; color: #fff; background: var(--wall); overflow-x: hidden; }
+  img { display: block; max-width: 100%; }
+  [data-speed] { will-change: translate; }
+
+  /* hanging decor: hover swing on `rotate`, parallax on `translate` */
+  .hang { position: absolute; z-index: 5; transform-origin: 50% 0;  filter: drop-shadow(0 18px 16px rgba(30, 5, 5, .4)); }
+  /* still until the pointer touches it, then a swing that dies down */
+  .hang.nudge { animation: swing 2.6s ease-out; }
+  @keyframes swing { 0% { rotate: 0deg; } 12% { rotate: calc(var(--a, 5deg) * 2); } 32% { rotate: calc(var(--a, 5deg) * -1.4); } 52% { rotate: var(--a, 5deg); } 72% { rotate: calc(var(--a, 5deg) * -.5); } 88% { rotate: calc(var(--a, 5deg) * .2); } 100% { rotate: 0deg; } }
+  /* fir bough entering from a side; ornaments hang behind the needles so their strings disappear into the branch */
+  .bough { position: absolute; left: 0; z-index: 5; isolation: isolate; aspect-ratio: 1351 / 509; transform-origin: 0 55%; animation: sway var(--sd, 7s) ease-in-out infinite alternate; pointer-events: none; }
+  .bough.r { left: auto; right: 0; transform-origin: 100% 55%; }
+  .bough.r .branch { scale: -1 1; }
+  .bough .branch { position: relative; z-index: 2; width: 100%; filter: drop-shadow(0 16px 14px rgba(20, 0, 4, .45)); }
+  .bough .hang { z-index: 1; top: 44%; translate: -50% 0; pointer-events: auto; }
+  @keyframes sway { from { rotate: -1.5deg; } to { rotate: 1.5deg; } }
+  .float { position: absolute; z-index: 5; animation: bob var(--d, 5s) ease-in-out var(--delay, 0s) infinite alternate; filter: drop-shadow(0 26px 22px rgba(0, 0, 0, .5)); }
+  @keyframes bob { from { transform: translateY(-10px) rotate(-3deg); } to { transform: translateY(10px) rotate(3deg); } }
+
+  /* handwriting-style wipe for script lines */
+  /* the clip sits on an inner <i>: a fully clipped target would never report as intersecting */
+  .write > i { display: block; font-style: normal; clip-path: inset(-20% 100% -20% 0); transition: clip-path 2.2s cubic-bezier(.6, .1, .3, 1); }
+  .write.in > i { clip-path: inset(-20% -5% -20% 0); }
+
+  /* ---------- hero: photographed calendar on a red wall ---------- */
+  .wall { position: relative; padding: clamp(36px, 5vw, 64px) 20px 26vh; text-align: center; background: #9d0c1c url(assets/redfelt.webp) center top / cover; }
+  .wall h1 { position: relative; z-index: 6; font: 400 clamp(46px, 6.6vw, 100px)/1 var(--script); margin-top: 4vh; text-shadow: 0 2px 3px rgba(90, 0, 12, .9), 0 0 26px rgba(90, 0, 12, .75); }
+  .wall .lede { position: relative; z-index: 6; max-width: 440px; margin: 10px auto 0; font-size: 13px; text-shadow: 0 1px 6px rgba(60, 0, 8, .8); }
+
+  .stage { position: relative; display: grid; grid-template-columns: 1fr min(580px, 88vw, 52vh) 1fr; align-items: center; gap: clamp(12px, 3vw, 48px); margin-top: 8px; }
+  .scene { grid-column: 2; perspective: 1400px; }
+  .calendar { position: relative; aspect-ratio: 780 / 1330; transform-style: preserve-3d; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+  .calendar > .photo { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 22px 26px rgba(50, 0, 8, .5)) drop-shadow(0 4px 6px rgba(50, 0, 8, .35)); }
+
+  /* a pocket: the photo's own pocket lifts, the gift is pulled up out of it */
+  .slot { all: unset; position: absolute; cursor: pointer; transform-style: preserve-3d; }
+  .slot:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .slot .mouth { position: absolute; inset: 0 4% auto; height: 34%; border-radius: 50% 50% 0 0 / 30% 30% 0 0; background: radial-gradient(60% 100% at 50% 100%, #160c07, #3a241a); opacity: 0; transition: opacity .3s; }
+  .slot .gift { position: absolute; left: 6%; right: 6%; bottom: 6%; height: 96%; width: 88%; object-fit: contain; object-position: 50% 100%; transform: translateY(8%) scale(.86); transition: transform .9s var(--spring) .1s; filter: drop-shadow(0 10px 10px rgba(0, 0, 0, .5)); pointer-events: none; }
+  .calendar > .bow { position: absolute; left: 50%; top: 8.5%; width: 40%; translate: -50% 0; transform: translateZ(4px); filter: drop-shadow(0 6px 5px rgba(60, 0, 8, .4)); pointer-events: none; }
+  .slot .front { position: absolute; inset: 0; background-image: url(assets/calendar.webp); transform-origin: 50% 100%; transition: transform .55s cubic-bezier(.3, .6, .3, 1), box-shadow .55s; }
+  .slot:hover .front { transform: rotateX(-12deg); }
+  .slot.open .mouth { opacity: 1; }
+  .slot.open .front { transform: rotateX(-22deg) translateZ(6px); box-shadow: 0 -10px 16px -8px rgba(0, 0, 0, .5); }
+  .slot.open .gift { transform: translateY(-62%) scale(1.38); animation: tug 3s ease-in-out 1s infinite alternate; }
+  @keyframes tug { to { translate: 0 -5%; rotate: 3deg; } }
+  .slot.today .front { animation: nudge 2.4s ease-in-out infinite; }
+  @keyframes nudge { 0%, 70%, 100% { rotate: 0deg; } 76% { rotate: -3deg; } 84% { rotate: 3deg; } 92% { rotate: -1.5deg; } }
+
+  /* big gift showcase beside the calendar */
+  .show { grid-column: 1; grid-row: 1; justify-self: end; width: min(320px, 26vw); text-align: left; position: relative; z-index: 6; }
+  .show .pic { position: relative; height: clamp(180px, 22vw, 300px); perspective: 800px; }
+  .show .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; filter: drop-shadow(0 30px 26px rgba(40, 0, 6, .55)); transform: rotateY(var(--sy, 0deg)) rotateX(var(--sx, 0deg)); transition: transform .4s; }
+  .show .pic img.enter { animation: rise .9s var(--spring) both; }
+  @keyframes rise { from { opacity: 0; translate: 0 70px; scale: .6; rotate: -8deg; } }
+  .show .day { display: block; margin-top: 18px; font: 400 clamp(34px, 3.4vw, 50px)/1 var(--script); }
+  .show h3 { font: 800 clamp(26px, 2.6vw, 40px)/.95 var(--cond); text-transform: uppercase; letter-spacing: -.005em; }
+  .show p { margin-top: 8px; font-size: 13px; opacity: .85; max-width: 260px; }
+
+  /* ---------- fabric band: layered torn strips moving at different speeds ---------- */
+  .band { position: relative; z-index: 7; margin-top: -26vh; padding: 24vh clamp(20px, 5vw, 70px) 16vh; overflow-x: clip; }
+  .band::before { content: ""; position: absolute; inset: 14vh 0 11vh; background: #343f2e url(assets/tex/knit-tile.jpg) 0 0 / 300px; background-blend-mode: soft-light; }
+  .strip { position: absolute; left: -8%; width: 116%; max-width: none; height: clamp(150px, 20.5vw, 420px); object-fit: cover; /* cover trims width only, so the frayed edges stay */ pointer-events: none; filter: drop-shadow(0 18px 18px rgba(0, 0, 0, .45)); }
+  .strip.cloth { filter: hue-rotate(262deg) saturate(3.2) brightness(1.25) drop-shadow(0 14px 14px rgba(0, 0, 0, .4)); }
+  .band .copy { position: relative; z-index: 4; }
+  .statement { font: 800 clamp(34px, 5.6vw, 84px)/.95 var(--cond); text-transform: uppercase; letter-spacing: -.01em; max-width: 12.5em; text-shadow: 0 4px 22px rgba(0, 0, 0, .45); }
+  .statement.right { margin: clamp(70px, 10vw, 140px) 0 0 auto; text-align: right; }
+  .statement .ln { display: block; overflow: hidden; padding-bottom: .05em; }
+  /* driven by scroll in the rAF loop: --t goes 0 → 1 per line as the statement climbs the viewport, and back when scrolling up */
+  .statement .ln > span { display: block; opacity: var(--t, 0); transform: translateY(calc((1 - var(--t, 0)) * 70%)); filter: blur(calc((1 - var(--t, 0)) * 6px)); will-change: transform, opacity; }
+  .accent { font: 400 clamp(40px, 5.2vw, 76px)/1.05 var(--script); color: #fbf1e2; margin-top: 18px; max-width: 10em; text-shadow: 0 2px 3px rgba(10, 25, 15, .85), 0 0 22px rgba(10, 25, 15, .7); }
+
+  /* ---------- linen finale ---------- */
+  .finale { position: relative; z-index: 6; margin-top: -16vh; padding: 22vh 20px 24px; text-align: center; color: var(--ink); background: url(assets/linen.webp) center / cover; overflow: hidden; }
+  .finale .note { max-width: 15em; margin: 0 0 2vh .4vw; font: 500 clamp(24px, 2.3vw, 38px)/1.2 "Caveat", cursive; color: #1d2b4f; rotate: -1.5deg; transform-origin: 0 0; }
+  .drop { top: 0; z-index: 4; }
+  /* the thread is the ornament's own cord continued upward: an 8px slice of it repeated (decor/*-cord.webp), so cord and thread match */
+  .drop::before { content: ""; display: block; position: relative; z-index: 1; height: var(--len); background: var(--cord) center top / 100% auto repeat-y; }
+  .drop img { display: block; width: 100%; margin-top: -7.8%; } /* the thread covers the image's first ~30 of 384 px, so its cut top edge never shows */
+  .drop.flip::before, .drop.flip img { scale: -1 1; }
+  .shelf { height: 44vw; } /* toys are sized in vw, so the space under them is too */
+  .finale .script { position: relative; z-index: 6; display: block; text-align: right; font: 400 clamp(34px, 4.4vw, 64px)/1 var(--script); color: #fff; margin: 0 4vw -2px 0; text-shadow: 0 2px 12px rgba(60, 40, 20, .4); }
+  /* note, script and title share one column, so the note starts at the title's left edge */
+  .sign { position: relative; z-index: 6; width: min(94vw, 1500px); margin: 0 auto; text-align: left; }
+  .finale h2 { margin: 0; transform: translateY(40%); opacity: 0; transition: transform 1.2s var(--spring), opacity .8s; }
+  .finale h2.in { transform: none; opacity: 1; }
+  .finale h2 img { display: block; width: 100%; filter: drop-shadow(0 10px 14px rgba(60, 20, 10, .35)); }
+
+  @media (max-width: 860px) {
+    .stage { grid-template-columns: 1fr; }
+    .scene { grid-column: 1; justify-self: center; width: min(460px, 90vw); }
+    .show { grid-column: 1; grid-row: 2; justify-self: center; width: min(420px, 90vw); display: grid; grid-template-columns: 130px 1fr; gap: 14px; align-items: end; }
+    .show .pic { height: 150px; }
+    .show .day { margin-top: 0; }
+    .deco-l, .deco-r2 { display: none; }
+    /* statements span the full width on phones, so the candle and the bauble branch would sit on the text */
+    .band .float, .band .bough { display: none; }
+    /* the fabric strip keeps a 150px minimum here, so threads get that much extra and the toys are drawn larger */
+    .drop::before { height: calc(var(--len) + 170px); }
+    .finale .drop img, .finale .drop::before { width: 150%; max-width: none; margin-left: -25%; }
+    .shelf { height: 96vw; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .write { clip-path: none; }
+    .statement .ln > span, .finale h2 { transform: none; opacity: 1; }
+  }
+</style>
+</head>
 <body>
-<header class="top"><a class="wordmark" href="#top">SCHUSS</a><nav class="tabs" aria-label="Shop sections"><button class="active" data-scroll="top">The run</button><button data-scroll="catalog">Pieces</button><button data-scroll="story">Journal</button></nav><button class="bag" id="bag">Bag <b id="bag-count">0</b></button></header>
-<main id="top"><section class="hero" aria-label="Alpine collection campaign"><div class="hero-media"><img src="assets/hero.jpg" alt="Skier carving down an alpine slope"></div><div class="hero-title"><div class="eyebrow">Winter collection · 2026</div><h1>Made for<br>the descent.</h1><p>Thoughtful equipment for the long way down. Built to move with you.</p></div><div class="hero-foot"><strong>47° 13' N, 10° 30' E</strong><span>Arlberg, Austria · 2,438 m</span></div><button class="hotspot hs-one" aria-label="View Cloud 9 goggles" data-item="Cloud 9 Goggles"></button><button class="hotspot hs-two" aria-label="View Alpine shell" data-item="Alpine Shell"></button><button class="hotspot hs-three" aria-label="View Piste Shield" data-item="Piste Shield"></button><aside class="product-panel" id="product-panel"><div class="panel-image"><img id="panel-img" src="assets/detail.jpg" alt="Piste Shield ski goggles"></div><div class="panel-top"><h2 id="panel-name">Piste Shield</h2><span class="price" id="panel-price">$140</span></div><p class="panel-desc" id="panel-desc">Wide vision, low profile. The lens cuts glare without losing detail when the weather closes in.</p><div class="specs"><span>Lens<b id="spec-lens">S2 / Smoke</b></span><span>Frame<b id="spec-frame">TR90 / Slate</b></span><span>Made in<b>Chamonix</b></span></div><button class="add" id="add">Add to bag</button></aside><div class="slide-count"><b>01</b><span></span><small class="mono">04 / The ridgeline</small></div></section>
-<div class="ticker"><div>Built for the mountain <i>✳</i> Tested in the elements <i>✳</i> Made to last <i>✳</i> Built for the mountain <i>✳</i> Tested in the elements <i>✳</i> Made to last <i>✳</i></div></div>
-<section id="catalog"><div class="section-head"><h2>Pieces for<br>the peaks.</h2><p>Technical layers and considered objects. Each piece earns its place in your pack.</p></div><div class="catalog"><div class="filters"><button class="active" data-filter="all">All pieces</button><button data-filter="layers">Layers</button><button data-filter="accessories">Accessories</button><button data-filter="equipment">Equipment</button></div><div class="grid" id="grid"></div></div></section>
-<section class="story" id="story"><div><div class="eyebrow">Field notes · 01</div><h2>Find your<br>own line.</h2><p>The mountain changes every hour. We make gear for the changing light, the unexpected turn, and the last run when your legs say enough.</p><a href="#catalog">Explore the collection ↗</a></div><img src="assets/gear.jpg" alt="SCHUSS winter equipment collection"></section></main><footer class="footer"><span>SCHUSS · Alpine equipment</span><span>Designed for the days that stay with you.</span><span>© 2026</span></footer><div class="toast" id="toast" role="status">Added to your bag</div>
+
+<section class="wall">
+  <div class="bough" style="top:2vh;width:clamp(230px,32vw,560px)" data-speed="-.3">
+    <img class="hang" src="assets/decor/carousel.webp" alt="" style="left:50%;width:36%;--d:5.2s;--a:5deg">
+    <img class="hang" src="assets/decor/star.webp" alt="" style="left:82%;width:25%;--d:4.1s;--delay:-1s">
+    <img class="branch" src="assets/decor/branch-a.webp" alt="">
+  </div>
+  <div class="bough r" style="top:12vh;width:clamp(220px,30vw,520px);--sd:8s" data-speed="-.45">
+    <img class="hang" src="assets/decor/bear-white.webp" alt="" style="left:50%;width:36%;--d:4.4s;--a:6deg">
+    <img class="hang deco-r2" src="assets/decor/heart-gold.webp" alt="" style="left:20%;width:25%;--d:3.9s;--delay:-1.6s">
+    <img class="branch" src="assets/decor/branch-b.webp" alt="">
+  </div>
+
+  <h1 class="write">open the advent calendar</h1>
+  <p class="lede">An advent calendar is not only about presents. It is twenty-four small, cosy pauses that bring the season closer, one pocket at a time.</p>
+
+  <div class="stage">
+    <div class="scene"><div class="calendar" id="cal"><img class="photo" src="assets/calendar.webp" alt="Linen advent calendar shaped like a house with 24 numbered pockets"><img class="bow" src="assets/decor/bow.webp" alt=""></div></div>
+    <aside class="show" id="show" aria-live="polite" data-speed="-.08">
+      <div class="pic"><img id="showImg" src="assets/gifts/09.webp" alt=""></div>
+      <div><span class="day" id="showDay">day 9 · today</span><h3 id="showName">Pull a gift from a pocket</h3><p id="showNote">Tap any pocket. Something small is waiting inside each one.</p></div>
+    </aside>
+  </div>
+</section>
+
+<section class="band">
+  <img class="strip" src="assets/strip-wide.webp" alt="" style="top:6vh" data-speed=".32">
+  <img class="strip" src="assets/strip-wide.webp" alt="" style="top:26%;transform:scaleX(-1) rotate(1deg)" data-speed=".2">
+  <img class="strip cloth" src="assets/strip-wide.webp" alt="" style="top:44%;transform:scaleX(-1) rotate(-2deg)" data-speed=".1">
+  <img class="strip" src="assets/strip-wide.webp" alt="" style="top:56%;transform:rotate(2deg)" data-speed=".24">
+  <img class="strip" src="assets/strip-wide.webp" alt="" style="bottom:-12vh;transform:scaleX(-1)">
+
+  <img class="float" id="candle" src="assets/decor/candle.webp" alt="" style="right:12vw;top:6vh;width:clamp(150px,17vw,280px);--d:6s">
+  <div class="bough r" style="top:4vh;width:clamp(240px,34vw,600px);--sd:9s" data-speed="-.6">
+    <img class="hang" src="assets/decor/bauble.webp" alt="" style="left:42%;width:34%;--d:5s;--a:3deg">
+    <img class="branch" src="assets/decor/branch-a.webp" alt="">
+  </div>
+
+  <div class="copy">
+    <p class="statement" data-split>Every day of December is a small wonder. Even the simplest moments feel like a holiday when we notice them</p>
+    <p class="accent write">the holiday begins with you…</p>
+    <p class="statement right" data-split>Let pine needles, twinkling lights and the smiles of loved ones remind you that the season is already here</p>
+  </div>
+</section>
+
+<section class="finale">
+  <div class="shelf"></div>
+  <!-- ornaments on long threads that come out from under the green fabric -->
+  <!-- packed edge to edge; neighbours overlap so a swing passes one behind the other -->
+  <!-- thread lengths in vw: the green strip above scales with width, so threads must too -->
+  <div class="hang drop" style="left:-4%;--len:13vw;width:26vw;z-index:5;--cord:url(assets/decor/carousel-cord.webp)"><img src="assets/decor/carousel.webp" alt=""></div>
+  <div class="hang drop" style="left:13%;--len:25vw;width:19vw;z-index:6;--a:7deg;--cord:url(assets/decor/bear-green-cord.webp)"><img src="assets/decor/bear-green.webp" alt=""></div>
+  <div class="hang drop" style="left:26%;--len:17vw;width:16vw;z-index:4;--cord:url(assets/decor/star-cord.webp)"><img src="assets/decor/star.webp" alt=""></div>
+  <div class="hang drop" style="left:37%;--len:22vw;width:17vw;z-index:7;--cord:url(assets/decor/heart-gold-cord.webp)"><img src="assets/decor/heart-gold.webp" alt=""></div>
+  <div class="hang drop" style="left:49%;--len:14vw;width:19vw;z-index:5;--a:3deg;--cord:url(assets/decor/bauble-cord.webp)"><img src="assets/decor/bauble.webp" alt=""></div>
+  <div class="hang drop flip" style="left:60%;--len:20vw;width:23vw;z-index:6;--a:5deg;--cord:url(assets/decor/bear-white-cord.webp)"><img src="assets/decor/bear-white.webp" alt=""></div>
+  <div class="hang drop flip" style="left:78%;--len:11vw;width:25vw;z-index:4;--cord:url(assets/decor/carousel-cord.webp)"><img src="assets/decor/carousel.webp" alt=""></div>
+  <div class="sign">
+    <p class="note write">We made this page to remind you that the season does not have to be loud. A few small wonders a day, like when we were children. That is all.</p>
+    <span class="script write">the magic is coming…</span>
+    <h2 data-in><img src="assets/title.webp" alt="The Quiet Season"></h2>
+  </div>
+</section>
+
 <script>
-const items=[
- {name:'Cloud 9 Goggles',type:'Accessories',price:180,tag:'Best seller',desc:'A low-profile frame with a wide field of view. Contrast lens keeps terrain readable when the sky turns flat.',lens:'S2 / Rose',frame:'Bio acetate',img:'assets/gear.jpg'},
- {name:'Alpine Shell',type:'Layers',price:420,tag:'New season',desc:'A weatherproof three-layer shell with room to move. Made for lift lines, storm days and the traverse home.',lens:'3L / 20K',frame:'Recycled nylon',img:'assets/hero.jpg'},
- {name:'Piste Shield',type:'Accessories',price:140,tag:'Lightweight',desc:'Wide vision, low profile. The lens cuts glare without losing detail when the weather closes in.',lens:'S2 / Smoke',frame:'TR90 / Slate',img:'assets/detail.jpg'},
- {name:'Tour Mitt',type:'Accessories',price:95,tag:'Warmth',desc:'A soft leather palm and insulating wool liner keep your hands warm without losing the feel of your poles.',lens:'Wool / 80g',frame:'Goat leather',img:'assets/gear.jpg'},
- {name:'Cloud Bib',type:'Layers',price:310,tag:'Mountain fit',desc:'A clean, articulated bib with a high back and adjustable suspenders. Built to layer over your favorite base.',lens:'3L / 20K',frame:'Recycled shell',img:'assets/gear.jpg'},
- {name:'Summit Boots',type:'Equipment',price:560,tag:'Precision',desc:'A responsive alpine boot with a supportive flex and a warm liner that molds to your foot over time.',lens:'Flex / 110',frame:'Pebax shell',img:'assets/detail.jpg'},
- {name:'Ridge Fleece',type:'Layers',price:160,tag:'Mid layer',desc:'A quick-drying grid fleece that traps warmth on the chair and breathes on the climb.',lens:'Grid / 240g',frame:'Recycled yarn',img:'assets/hero.jpg'},
- {name:'Line Pole',type:'Equipment',price:120,tag:'Pair',desc:'Light, balanced poles with a dependable grip and a strap that releases when the day gets rough.',lens:'Aluminium',frame:'Carbon blend',img:'assets/gear.jpg'}
-];let bag=0,toastTimer;const grid=document.querySelector('#grid');function draw(filter='all'){grid.innerHTML=items.filter(x=>filter==='all'||x.type.toLowerCase()===filter).map(x=>`<button class="item" data-name="${x.name}"><span class="item-tag">${x.tag}</span><span class="item-visual"><img src="${x.img}" alt="${x.name}"></span><span class="item-info"><span><strong>${x.name}</strong><small>${x.type}</small></span><span>$${x.price}</span></span></button>`).join('');grid.querySelectorAll('.item').forEach(el=>el.addEventListener('click',()=>selectItem(el.dataset.name)))}function selectItem(name){const x=items.find(i=>i.name===name);if(!x)return;document.querySelector('#panel-name').textContent=x.name;document.querySelector('#panel-price').textContent='$'+x.price;document.querySelector('#panel-desc').textContent=x.desc;document.querySelector('#spec-lens').textContent=x.lens;document.querySelector('#spec-frame').textContent=x.frame;document.querySelector('#panel-img').src=x.img;document.querySelector('#panel-img').alt=x.name;document.querySelector('#product-panel').animate([{transform:'translateY(-50%) translateX(12px)',opacity:.55},{transform:'translateY(-50%) translateX(0)',opacity:1}],{duration:360,easing:'cubic-bezier(.2,.75,.25,1)'})}draw();document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('active',x===b));draw(b.dataset.filter)}));document.querySelectorAll('.hotspot').forEach(b=>b.addEventListener('click',()=>selectItem(b.dataset.item)));document.querySelector('#add').addEventListener('click',()=>{bag++;document.querySelector('#bag-count').textContent=bag;const t=document.querySelector('#toast');t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),1700)});document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x===b));document.getElementById(b.dataset.scroll).scrollIntoView({behavior:'smooth'})}));document.querySelector('#bag').addEventListener('click',()=>{const t=document.querySelector('#toast');t.textContent=bag?`${bag} item${bag===1?'':'s'} in your bag`:'Your bag is empty';t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>{t.classList.remove('show');t.textContent='Added to your bag'},1800)});
-</script></body></html>
+  // [name, short note]; image n = assets/gifts/NN.webp
+  const gifts = [
+    ["Rose hand cream", "Soft rose and shea for cold-weather hands."],
+    ["Ginger biscuits", "Spiced, crisp and baked in small batches."],
+    ["Pine & cedar candle", "The smell of a walk in the snowy woods."],
+    ["Cherry lip balm", "A little winter colour for the pocket."],
+    ["Wool socks", "Thick, warm and made for slow mornings."],
+    ["Dark chocolate", "Seventy percent, one square at a time."],
+    ["Winter roast coffee", "Dark beans for the first light of the day."],
+    ["Felt teddy bear", "A small friend with a red knitted scarf."],
+    ["Candied orange", "Sun-bright slices for tea or for snacking."],
+    ["Oat & milk soap", "Gentle, creamy and quietly scented."],
+    ["Linen notebook", "For lists, wishes and the year that ends."],
+    ["Wildflower honey", "Golden, slow and perfect with warm milk."],
+    ["Cranberry nail polish", "Number twenty-four, a deep festive red."],
+    ["Winter tea", "Loose leaf with cinnamon, rose hips and orange."],
+    ["Knitted scarf", "Thick red wool, a hug for evening walks."],
+    ["Peppermint candies", "Striped, cool and very old-fashioned."],
+    ["Roasted chestnuts", "Warm from the street, sweet and smoky."],
+    ["Rose face mist", "A soft cloud of rose water for dry air."],
+    ["Glass ornament", "One more green bauble for the tree."],
+    ["Cinnamon pretzel", "Sugar, butter and a cosy kitchen smell."],
+    ["Knit mittens", "Little pines on cream wool."],
+    ["Cranberry jam", "Tart, ruby red and good on everything."],
+    ["Mulled spice syrup", "Orange, clove and star anise in a bottle."],
+    ["A sealed wish", "A handwritten note, opened on the last day."],
+  ];
+
+  // pocket grid measured on calendar.webp (780×1330 cut-out)
+  const W = 780, H = 1330, PW = 146, PH = 142;
+  const cal = document.getElementById("cal");
+  const showImg = document.getElementById("showImg"), showDay = document.getElementById("showDay"),
+        showName = document.getElementById("showName"), showNote = document.getElementById("showNote");
+  const TODAY = 9;
+  gifts.forEach(([name, note], i) => {
+    const r = Math.floor(i / 4), c = i % 4, x = 70 + c * 162.3, y = 330 + r * 155.4, n = String(i + 1).padStart(2, "0");
+    const b = document.createElement("button");
+    b.className = "slot" + (i + 1 === TODAY ? " today" : "");
+    b.setAttribute("aria-label", `Day ${i + 1}`);
+    b.setAttribute("aria-expanded", "false");
+    Object.assign(b.style, { left: x / W * 100 + "%", top: y / H * 100 + "%", width: PW / W * 100 + "%", height: PH / H * 100 + "%" });
+    b.innerHTML = `<span class="mouth"></span><img class="gift" src="assets/gifts/${n}.webp" alt="" loading="lazy">
+      <span class="front" style="background-size:${W / PW * 100}% ${H / PH * 100}%;background-position:${x / (W - PW) * 100}% ${y / (H - PH) * 100}%"></span>`;
+    b.onclick = () => {
+      const open = b.classList.toggle("open");
+      b.classList.remove("today");
+      b.setAttribute("aria-expanded", open);
+      if (!open) return;
+      showImg.src = `assets/gifts/${n}.webp`; showImg.alt = name;
+      showImg.classList.remove("enter"); void showImg.offsetWidth; showImg.classList.add("enter");
+      showDay.textContent = `day ${i + 1}`; showName.textContent = name; showNote.textContent = note;
+    };
+    cal.append(b);
+  });
+
+  // split statements into their real rendered lines (measured), each line rises in turn; redone on resize
+  const splitLines = p => {
+    const text = p.dataset.text ??= p.textContent.trim();
+    p.innerHTML = text.split(" ").map(w => `<span class="w">${w}</span>`).join(" ");
+    const lines = [];
+    let top = null;
+    for (const w of p.querySelectorAll(".w")) {
+      if (w.offsetTop !== top) { lines.push([]); top = w.offsetTop; }
+      lines[lines.length - 1].push(w.textContent);
+    }
+    p.innerHTML = lines.map((l, i) => `<span class="ln"><span style="--i:${i}">${l.join(" ")}</span></span>`).join("");
+  };
+  const splits = [...document.querySelectorAll("[data-split]")];
+  document.fonts.ready.then(() => splits.forEach(splitLines));
+  splits.forEach(splitLines);
+  let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => splits.forEach(splitLines), 150); });
+  document.querySelectorAll(".write").forEach(el => el.innerHTML = `<i>${el.innerHTML}</i>`);
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add("in"), io.unobserve(e.target))), { threshold: .3 });
+  document.querySelectorAll(".write, [data-split], [data-in]").forEach(el => io.observe(el));
+
+  // ponytail: one rAF loop for parallax (lerped), candle path and pointer tilt; ~20 elements, no library
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const par = [...document.querySelectorAll("[data-speed]")].map(el => ({ el, s: +el.dataset.speed, y: 0 }));
+  for (const h of document.querySelectorAll(".hang")) {
+    h.addEventListener("pointerenter", () => h.classList.add("nudge"));
+    h.addEventListener("animationend", () => h.classList.remove("nudge"));
+  }
+  let tx = 0, ty = 0, cy = 0;
+  const band = document.querySelector(".band"), candle = document.getElementById("candle");
+  addEventListener("pointermove", e => { tx = e.clientX / innerWidth - .5; ty = e.clientY / innerHeight - .5; }, { passive: true });
+  const statements = [...document.querySelectorAll(".statement")];
+  const loop = () => {
+    // each line rises over its own slice of scroll: the block starts at 98% of the viewport height and is fully in at 33%
+    for (const s of statements) {
+      const lines = s.querySelectorAll(".ln > span"), r = s.getBoundingClientRect();
+      const p = (innerHeight * .98 - r.top) / (innerHeight * .65);
+      // lines overlap (each spans 1.8 slots) and the shown value eases toward the scroll target, so fast wheel steps glide
+      lines.forEach((l, i) => {
+        const goal = Math.min(1, Math.max(0, (p * (lines.length + .8) - i) / 1.8));
+        l._t = (l._t ?? 0) + (goal - (l._t ?? 0)) * .07;
+        const e = l._t * l._t * (3 - 2 * l._t);
+        l.style.setProperty("--t", e.toFixed(4));
+      });
+    }
+    for (const p of par) {
+      const r = p.el.parentElement.getBoundingClientRect();
+      const target = ((r.top + r.height / 2) - innerHeight / 2) * p.s;
+      p.y += (target - p.y) * .12;
+      p.el.style.translate = `0 ${p.y.toFixed(1)}px`;
+    }
+    // candle slides down-left across the band, between the two statements
+    { const r = band.getBoundingClientRect(), p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height * .55)));
+      cy += (p - cy) * .1; // down the right of statement 1, cross left only inside the red strip, then down the left of statement 2
+      const sx = Math.min(1, Math.max(0, (cy - .5) / .22)), ex = sx * sx * (3 - 2 * sx);
+      candle.style.translate = `${(-ex * 62).toFixed(2)}vw ${(cy * r.height * .55).toFixed(1)}px`; }
+    cal.style.setProperty("--ry", `${(tx * 12).toFixed(2)}deg`);
+    cal.style.setProperty("--rx", `${(-ty * 8).toFixed(2)}deg`);
+    showImg.style.setProperty("--sy", `${(tx * 26).toFixed(2)}deg`);
+    showImg.style.setProperty("--sx", `${(-ty * 14).toFixed(2)}deg`);
+    requestAnimationFrame(loop);
+  };
+  if (!reduce) loop();
+</script>
+</body>
+</html>
